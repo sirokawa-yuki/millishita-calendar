@@ -77,4 +77,4 @@ Muse가 변경 내역에서 달라진 부분만 기존 달력에 적용합니다
 
 - 이 문서는 Muse 사용자를 대상으로 합니다.
 - 비공식 팬 제작 자료이며, 아이돌마스터 및 밀리언라이브!와 관련 권리는 각 권리자에게 있습니다.
-- 이벤트 기간과 가챠 일정은 [아이돌마스터 공식 뉴스](https://idolmaster-official.jp/news)와 [밀리시타 공식 X(@imasml_theater)](https://x.com/imasml_theater)의 공식 공지를 우선해주세요.
+- 이벤트 기간과 가챠 일정은 [아이돌마스터 공식 뉴스](https://idolmaster-official.jp/news)를 먼저 확인하고, 그다음 [밀리시타 공식 X(@imasml_theater)](https://x.com/imasml_theater)를 확인해주세요. 달력 일정의 출처 링크도 이 둘 중 하나만 남기고, 비공식 페이지 링크는 쓰지 않습니다.

@@ -57,4 +57,4 @@ Museが変更内容から変わった部分だけを既存のカレンダーに�
 
 - この文書はMuseユーザーを対象としています。
 - 非公式のファン制作資料です。アイドルマスターおよびミリオンライブ！に関する権利は各権利者に帰属します。
-- イベント期間やガシャの日程は、[アイドルマスター公式ニュース](https://idolmaster-official.jp/news)と[ミリシタ公式X（@imasml_theater）](https://x.com/imasml_theater)の公式告知を優先してください。
+- イベント期間やガシャの日程は、[アイドルマスター公式ニュース](https://idolmaster-official.jp/news)を先に確認し、次に[ミリシタ公式X（@imasml_theater）](https://x.com/imasml_theater)を確認してください。カレンダーの予定の出典リンクもこのどちらかだけを残し、非公式ページのリンクは使いません。
